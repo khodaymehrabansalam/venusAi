@@ -20,9 +20,10 @@ python3 -m http.server 8000
 
 Open `http://localhost:8000`.
 
-## Publishing status
+## Publishing
 
-The source files are available in this repository, but GitHub Pages is not
-enabled. The current GitHub integration denied Pages activation, so the site is
-not yet publicly hosted. Search engines can only index it after publication;
-ranking and news coverage cannot be guaranteed.
+GitHub Pages is configured to deploy the static site through the workflow in
+`.github/workflows/pages.yml` whenever changes are pushed to `main`. The public
+site is `https://khodaymehrabansalam.github.io/venusAi/` after a successful
+deployment. Search engines can index it after publication; ranking and news
+coverage cannot be guaranteed.
